@@ -1,7 +1,10 @@
 ## Hi there 👋
 💻 Estudante de Informática no IFC
+
 🚀 Em constante aprendizado e evolução
+
 🎯 Explorando o mundo da programação e tecnologia
+
 📚 Transformando conhecimento em projetos.
 
 <!--
