@@ -1,4 +1,8 @@
 ## Hi there 👋
+💻 Estudante de Informática no IFC
+🚀 Em constante aprendizado e evolução
+🎯 Explorando o mundo da programação e tecnologia
+📚 Transformando conhecimento em projetos.
 
 <!--
 **passosschumacherevelyn-cyber/passosschumacherevelyn-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
